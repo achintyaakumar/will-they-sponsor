@@ -4008,3 +4008,4 @@
 {"key": "98ead9e5176c7cbb", "stance": "none", "opt_ok": null, "note": "'Sponsor levels' refers to executive sponsors, not visa sponsorship.", "quote": "", "model": "haiku"}
 {"key": "45ef773671123718", "stance": "citizen_only", "opt_ok": false, "note": "Requires U.S. Person status (citizens or permanent residents) plus security clearance eligibility.", "quote": "Must be a U.S. Person (this includes U.S. Citizens and Permanent Residents).", "model": "haiku"}
 {"key": "305f509190133b25", "stance": "citizen_only", "opt_ok": false, "note": "Requires U.S. Person status (citizens or permanent residents) for export-controlled ITAR/EAR work.", "quote": "Must be a U.S. Person (this includes U.S. Citizens and Permanent Residents).", "model": "haiku"}
+{"key": "7ceaabceeb0426f0", "stance": "none", "opt_ok": null, "note": "Snippet says nothing about work authorization or sponsorship.", "quote": "", "model": "haiku"}
