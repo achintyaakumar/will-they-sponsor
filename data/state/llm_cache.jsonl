@@ -4020,3 +4020,5 @@
 {"key": "3de9250463e09c33", "stance": "none", "opt_ok": null, "note": "No mention of work authorization or immigration.", "quote": "", "model": "haiku"}
 {"key": "8bd4cd269e8ecd3a", "stance": "none", "opt_ok": null, "note": "No mention of work authorization or immigration.", "quote": "", "model": "haiku"}
 {"key": "980c9fc30cea1a1c", "stance": "none", "opt_ok": null, "note": "No mention of work authorization or immigration.", "quote": "", "model": "haiku"}
+{"key": "0cce7d1992aa9fd0", "stance": "citizen_only", "opt_ok": false, "note": "Requires an active Secret clearance or higher, or ability to obtain one.", "quote": "Active Secret security clearance (or higher), or the ability to obtain one.", "model": "haiku"}
+{"key": "226194061ae8bb2c", "stance": "citizen_only", "opt_ok": false, "note": "ITAR-controlled role; requires US citizen, green card holder, refugee, or asylee.", "quote": "Must be a U.S Citizen or Permanent Resident", "model": "haiku"}
